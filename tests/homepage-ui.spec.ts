@@ -87,9 +87,9 @@ test.describe('homepage content contract', () => {
 
   test('uses descriptive, successfully loaded local publication figures', async ({ page }) => {
     const figures = page.locator('.publication-card__figure img');
-    await expect(figures).toHaveCount(2);
+    await expect(figures).toHaveCount(3);
 
-    for (let index = 0; index < 2; index += 1) {
+    for (let index = 0; index < 3; index += 1) {
       const figure = figures.nth(index);
       await figure.scrollIntoViewIfNeeded();
       await expect.poll(() => figure.evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);

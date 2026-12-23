@@ -13,7 +13,7 @@ redirect_from:
   <p class="home-hero__advisor">Advised by <a href="https://jasonwunix.com/">Prof. Jason Wu</a> in Purdue's <a href="https://ciderlab.org/">CIDER Lab</a>.</p>
   <nav class="home-hero__actions" aria-label="Profile actions">
     <a class="btn btn--primary" href="#publications">View Publications</a>
-    <a class="btn" href="mailto:yoo153@purdue.edu">Email Me</a>
+    <a class="btn" href="mailto:danyoo@purdue.edu">Email Me</a>
   </nav>
 </header>
 
@@ -48,6 +48,20 @@ redirect_from:
     <h2 id="publications-title" class="visually-hidden">Publications</h2>
   </header>
   <div class="publication-grid">
+    <article class="publication-card">
+      <figure class="publication-card__figure">
+        <div class="publication-card__figure-frame">
+          <img src="/images/pub/2026-iui-evalagent.webp" width="1600" height="805" loading="lazy" decoding="async" alt="EvalAgent workflow from configuring agent value profiles through trajectory comparison and evidence-grounded judging." />
+        </div>
+      </figure>
+      <div class="publication-card__body">
+        <p class="publication-card__venue">CHI 2027 · Accepted</p>
+        <h3>EvalAgent: Trajectory-Grounded Comparison of GUI Agent Behavior</h3>
+        <p class="publication-card__contribution publication-card__summary">Evaluates GUI agents by their process, comparing trajectories under contrasting value profiles with evidence-grounded judgments.</p>
+        <p class="publication-card__authors">Yukun Yang, Simret Araya Gebreegziabher, <strong>Hojun Yoo</strong>, Charles Chiang, Chaoran Chen, Annalisa Szymanski, Yinuo Yang, Hyo Jin Do, Zahra Ashktorab, Werner Geyer, Diego Gómez-Zará, and Toby Jia-Jun Li</p>
+      </div>
+    </article>
+
     <article class="publication-card">
       <figure class="publication-card__figure">
         <div class="publication-card__figure-frame">
@@ -86,6 +100,10 @@ redirect_from:
     <h2 id="news-title" class="visually-hidden">News</h2>
   </header>
   <ol class="news-timeline">
+    <li class="news-timeline__item">
+      <time datetime="2026-12">Dec 2026</time>
+      <p class="news-timeline__content"><strong>EvalAgent: Trajectory-Grounded Comparison of GUI Agent Behavior</strong> was accepted to CHI 2027.</p>
+    </li>
     <li class="news-timeline__item">
       <time datetime="2026-08">Aug 2026</time>
       <p class="news-timeline__content"><strong>Started my Ph.D. at Purdue University and joined the <a href="https://ciderlab.org/">CIDER Lab</a>.</strong> I also began serving as a teaching assistant for CS 593: Graduate Human-Computer Interaction.</p>

@@ -37,6 +37,8 @@
     {% if post.collection == 'publications' %}
       {% if post.status == 'submitted' %}
         <p>Submitted to <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
+      {% elsif post.status == 'accepted' %}
+        <p>Accepted to <i>{{ post.venue }}</i></p>
       {% else %}
         <p>Published in <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
       {% endif %}
