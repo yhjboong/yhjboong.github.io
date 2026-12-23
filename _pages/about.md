@@ -55,7 +55,7 @@ redirect_from:
         </div>
       </figure>
       <div class="publication-card__body">
-        <p class="publication-card__venue">CHI 2027 · Accepted</p>
+        <p class="publication-card__venue">CHI 2027</p>
         <h3>EvalAgent: Trajectory-Grounded Comparison of GUI Agent Behavior</h3>
         <p class="publication-card__contribution publication-card__summary">Evaluates GUI agents by their process, comparing trajectories under contrasting value profiles with evidence-grounded judgments.</p>
         <p class="publication-card__authors">Yukun Yang, Simret Araya Gebreegziabher, <strong>Hojun Yoo</strong>, Charles Chiang, Chaoran Chen, Annalisa Szymanski, Yinuo Yang, Hyo Jin Do, Zahra Ashktorab, Werner Geyer, Diego Gómez-Zará, and Toby Jia-Jun Li</p>
