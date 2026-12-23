@@ -5,7 +5,7 @@ category: manuscripts
 excerpt: 'We investigate how users preferences and values impact LLM-powered web GUI agents reasoning and behavior across shopping, travel, dining, and housing tasks.'
 date: 2026-03-23
 venue: 'IUI'
-status: accepted
+status: published
 citation: 'Gebreegziabher, S., Yang, Y., Chiang, C., Yoo, H., Chen, C., Do, H. J., Ashktorab, Z., Geyer, W., Gomez-Zara, D., Li, T. J.-J. (2026). The Behavioral Fabric of LLM-Powered GUI Agents: Human Values and Interaction Outcomes. IUI 2026, pp. 909-927.'
 ---
 
